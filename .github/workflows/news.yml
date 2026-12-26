@@ -16,7 +16,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 update.py
+      - run: unzip -o mode-am-morgen-github.zip -x README.md ".github/*"
         continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
         with:
